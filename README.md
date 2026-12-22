@@ -36,3 +36,6 @@ This case study demonstrates AI-assisted experimentation and evaluation, not ind
 ## Provenance and limitations
 
 The original project is local and uncommitted. Individual module authorship and source redistribution rights have not been established. Stockfish is an external engine referenced by the broader project. This documentation-only case study does not distribute engine code, model weights, training data, raw logs or third-party assets. It does not claim a measured Elo rating or reproducible benchmark. The write-up was prepared with AI assistance.
+
+## Structured evidence
+[`evidence/score-accounting.csv`](evidence/score-accounting.csv) transcribes the two aggregate rows above. In the historical row, zero unfinished means none separately reported, not that no games stopped early. The corrected row is derived arithmetic, not a rerun or a raw match log. Original engine source and tests remain excluded pending a rights and dependency review.
