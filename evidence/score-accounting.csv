@@ -1,0 +1,3 @@
+accounting_rule,wins,draws,losses,unfinished_reported,completed_counted,score,provenance
+historical_report,3,43,4,0,50,0.4900,saved_report_summary
+reclassified_cutoffs,3,39,4,4,46,0.4891,arithmetic_reconstruction
